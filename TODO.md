@@ -1,7 +1,8 @@
-* If email not in db, create new account, create temporary pwd, send email confirmation
+* Save log message in the db so user can pull up easily???? Not sure, this is mostly for developer to debug. 
+* Add confirm email page (API already finshed)
 * Add reset password page
-* Add log in Page
-* Task page should prompt login if not logged in
+
+
 
 * Email should include before after change screenshots
 * Chinese not displaying in email
