@@ -1,6 +1,8 @@
 * Save log message in the db so user can pull up easily???? Not sure, this is mostly for developer to debug. 
 
-* Add reset password page
+* Disable button or do something to prevent user from creating same task multiple times
+
+* Redirect task.html page after new task created if logged in, what to do if not logged in?
 
 * Test screenshot modal should show ROI
 
