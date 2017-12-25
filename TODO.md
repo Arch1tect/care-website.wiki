@@ -1,5 +1,5 @@
 * Save log message in the db so user can pull up easily???? Not sure, this is mostly for developer to debug. 
-
+* Spinner take some time to load, should pre load.
 * Scan all task is taking more than an hour to finish, should commit to db per task
 * Open source using a separate account, useful for getting PRs or have user create issues
 * Share the slack room invitation link
